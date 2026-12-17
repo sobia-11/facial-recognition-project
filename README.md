@@ -28,3 +28,23 @@ A facial recognition system that recognizes people in images, videos and live we
 - Total people with multiple images: 1680
 - Sample image size: 250 x 250
 - Image mode: RGB
+
+### Dataset Splitting
+
+- Selected people with at least two images.
+- Split the dataset into training, validation and testing sets.
+- Checked that no person appeared in more than one set.
+
+| Dataset | People | Percentage |
+|---------|--------|------------|
+| Training | 1176 | 70% |
+| Validation | 252 | 15% |
+| Testing | 252 | 15% |
+| Total | 1680 | 100% |
+
+### Image Preprocessing
+
+- Resized images to 112 x 112.
+- Converted images into tensors.
+- Normalized pixel values between -1 and 1.
+- Compared original and preprocessed images.
