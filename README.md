@@ -14,3 +14,17 @@ A facial recognition system that recognizes people in images, videos and live we
 - Total images: 13233
 - Maximum images per person: 530
 - Minimum images per person: 1
+
+## Day 2 - 17 December 2026
+
+- Checked the number of people with single and multiple images.
+- Explored the class imbalance using a bar graph.
+- Displayed the top 10 people with the most images.
+- Checked the size and color mode of a sample image.
+
+### Observations
+
+- Total people with one image: 4069
+- Total people with multiple images: 1680
+- Sample image size: 250 x 250
+- Image mode: RGB
