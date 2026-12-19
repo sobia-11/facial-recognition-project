@@ -48,3 +48,11 @@ A facial recognition system that recognizes people in images, videos and live we
 - Converted images into tensors.
 - Normalized pixel values between -1 and 1.
 - Compared original and preprocessed images.
+
+## Day 4 - 19 December 2026
+
+- Created a Siamese network using PyTorch.
+- Used CNN layers to extract facial features.
+- Added a 128-dimensional embedding layer.
+- Applied L2 normalization to the embeddings.
+- Implemented triplet loss with a margin of 0.2.
