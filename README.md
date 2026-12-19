@@ -49,6 +49,11 @@ A facial recognition system that recognizes people in images, videos and live we
 - Normalized pixel values between -1 and 1.
 - Compared original and preprocessed images.
 
+## Day 3 - 18 December 2026
+
+- Uploaded the Jupyter notebook to GitHub.
+- Included dataset exploration, splitting and image preprocessing.
+
 ## Day 4 - 19 December 2026
 
 - Created a Siamese network using PyTorch.
