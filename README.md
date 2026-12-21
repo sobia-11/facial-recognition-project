@@ -61,3 +61,22 @@ A facial recognition system that recognizes people in images, videos and live we
 - Added a 128-dimensional embedding layer.
 - Applied L2 normalization to the embeddings.
 - Implemented triplet loss with a margin of 0.2.
+
+## Day 6 - 21 December 2026
+
+- Implemented training and validation functions.
+- Trained easy, semi-hard and hard mining methods for 5 epochs each.
+- Compared training loss, validation loss and accuracy.
+- Plotted loss and accuracy comparison graphs.
+- Retained the trained weights of all three models.
+
+### Training Results
+
+| Mining Method | Training Loss | Validation Loss | Validation Accuracy |
+|---------------|---------------|-----------------|---------------------|
+| Easy | 0.0000 | 0.1474 | 71.43% |
+| Semi-hard | 0.1487 | 0.1004 | 79.37% |
+| Hard | 0.2024 | 0.1970 | 77.78% |
+
+- Semi-hard mining achieved the lowest validation loss and highest validation triplet accuracy.
+- Selected semi-hard mining for further training.
