@@ -7,7 +7,7 @@ A facial recognition system that recognizes people in images, videos and live we
 - Added the LFW dataset on Kaggle.
 - Checked the dataset structure.
 - Counted the total number of people and images.
-
+  
 ### Dataset Details
 
 - Total people: 5749
