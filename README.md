@@ -72,7 +72,7 @@ A facial recognition system that recognizes people in images, videos and live we
 
 ### Training Results
 
-| Mining Method | Training Loss | Validation Loss | Validation Accuracy |
+| Mining Method | Training Loss | Validation Loss | Validation Triplet Accuracy |
 |---------------|---------------|-----------------|---------------------|
 | Easy | 0.0000 | 0.1474 | 71.43% |
 | Semi-hard | 0.1487 | 0.1004 | 79.37% |
@@ -80,3 +80,12 @@ A facial recognition system that recognizes people in images, videos and live we
 
 - Semi-hard mining achieved the lowest validation loss and highest validation triplet accuracy.
 - Selected semi-hard mining for further training.
+
+## Day 7 - 22 December 2026
+- Completed final model training using semi-hard mining for 15 epochs.
+- Selected the best model checkpoint at epoch 13.
+- Generated training and validation graphs.
+- Saved and reloaded model weights successfully.
+- Achieved 82.14% validation and 81.35% test triplet accuracy.
+- Saved model configuration and evaluation results.
+
