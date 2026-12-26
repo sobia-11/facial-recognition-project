@@ -139,22 +139,22 @@ I tested a 5-person demo gallery (`10` enroll photos and `5` test photos per per
 
 ## Daily Progress
 
-### Day 1 — 16 December 2026
+### Day 1 - 16 December 2026
 - Created the project folders and added the LFW dataset on Kaggle.
 - Dataset: **5,749** people, **13,233** images (`1` to `530` images per person).
 
-### Day 2 — 17 December 2026
+### Day 2 - 17 December 2026
 - Checked single-image (`4,069`) and multi-image (`1,680`) people (`250 x 250` RGB).
 - Split multi-image people with no overlap: **1,176** train (`70%`), **252** val (`15%`), **252** test (`15%`).
 - Resized images to `112 x 112` and normalized pixels to `[-1, 1]`.
 
-### Day 3 — 18 December 2026
+### Day 3 - 18 December 2026
 - Uploaded the dataset exploration and preprocessing notebook to GitHub.
 
-### Day 4 — 19 December 2026
+### Day 4 - 19 December 2026
 - Built the custom Siamese CNN (`128`-D L2-normalized embedding) and Triplet Loss (`margin = 0.2`).
 
-### Day 6 — 21 December 2026
+### Day 6 - 21 December 2026
 - Trained Easy, Semi-hard, and Hard mining for `5` epochs each:
 
 | Mining Method | Train Loss | Val Loss | Val Triplet Accuracy |
@@ -165,12 +165,12 @@ I tested a 5-person demo gallery (`10` enroll photos and `5` test photos per per
 
 - Selected **semi-hard** mining for final training.
 
-### Day 7 — 22 December 2026
+### Day 7 - 22 December 2026
 - Trained the final model for `15` epochs and saved the best checkpoint at **epoch 12**.
 - Got **82.14%** validation and **81.35%** test triplet accuracy (`ROC AUC = 0.8288`).
 - Saved model weights, config, CSV results, and graphs.
 
-### Days 8–10 — 24–26 December 2026
+### Days 8–10:  24–26 December 2026
 - Connected the FastAPI backend (`backend/`) with the HTML/CSS/JS frontend (`frontend/`).
 - Added testing scripts (`src/test_model.py`, `src/smoke.py`, `src/pair_report.py`).
 - Improved face detection with eye-pair verification and tested enrollment, image, and video recognition.
