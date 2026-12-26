@@ -1,0 +1,9 @@
+torch==2.7.1
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+av>=14,<20
+Pillow>=11,<14
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+python-multipart>=0.0.20
+httpx>=0.28,<0.29
