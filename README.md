@@ -71,6 +71,8 @@ I selected semi-hard mining because it had the lowest validation loss.
 | Precision | 0.7949 |
 | Recall | 0.0312 |
 | F1 score | 0.0600 |
+| Saved verification threshold | 0.9600 |
+| App default threshold | 0.9437 |
 
 Verification accuracy and identification accuracy are different. The verification results are also affected by class imbalance.
 
