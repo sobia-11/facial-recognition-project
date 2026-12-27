@@ -46,6 +46,8 @@ No person is present in more than one set.
 | Total epochs | 15 |
 | Best epoch | 12 |
 
+This project uses Contrastive Learning with Triplet Loss. New people can be added without training the model again.
+
 ## Mining Results
 
 I trained three mining methods for 5 epochs each.
@@ -115,6 +117,8 @@ The testing scripts are present in the `src` folder.
 - `pair_report.py`
 
 The results and graphs are saved in the `results` folder.
+
+The system stores average embeddings in JSON. Cosine similarity is used for identification. If the similarity is below the threshold, the person is marked as Unknown.
 
 ## Demo Dataset
 
